@@ -1,0 +1,19 @@
+name: A problem in the docs
+description: Something in the manual is wrong, missing or hard to follow.
+labels: [docs]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The page's address, or its name in the Help window.
+      placeholder: https://obscura.tomfl.dev/docs/layer/blur
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong
+      description: What it says, and what you found instead (or what you were looking for).
+    validations:
+      required: true

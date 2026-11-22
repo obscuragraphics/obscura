@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A question, or something you made
+    url: https://github.com/obscuragraphics/obscura/discussions
+    about: Ask and share in Discussions.
+  - name: A security problem
+    url: mailto:contact@tomfl.dev
+    about: Please write privately instead of opening a public issue.
